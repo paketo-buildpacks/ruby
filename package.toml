@@ -14,7 +14,7 @@ uri = 'docker://docker.io/paketobuildpacks/image-labels:4.14.9'
 uri = 'docker://docker.io/paketobuildpacks/mri:2.0.20'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:8.14.1'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:9.0.0'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/passenger:0.16.13'
@@ -41,7 +41,7 @@ uri = 'docker://docker.io/paketobuildpacks/thin:0.5.94'
 uri = 'docker://docker.io/paketobuildpacks/unicorn:0.4.97'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn-install:2.7.34'
+uri = 'docker://docker.io/paketobuildpacks/yarn-install:2.7.35'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.2'
