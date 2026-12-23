@@ -22,11 +22,11 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/mri'
-version = '2.0.21'
+version = '2.0.22'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundler'
-version = '0.11.4'
+version = '0.11.5'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundle-install'
@@ -34,27 +34,27 @@ version = '0.9.39'
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '9.1.0'
+version = '9.1.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn'
-version = '2.6.3'
+version = '2.6.4'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn-install'
-version = '2.8.0'
+version = '2.8.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/rails-assets'
-version = '0.10.62'
+version = '0.10.63'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/puma'
-version = '0.5.39'
+version = '0.5.40'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -79,11 +79,11 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/mri'
-version = '2.0.21'
+version = '2.0.22'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundler'
-version = '0.11.4'
+version = '0.11.5'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundle-install'
@@ -91,27 +91,27 @@ version = '0.9.39'
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '9.1.0'
+version = '9.1.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn'
-version = '2.6.3'
+version = '2.6.4'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn-install'
-version = '2.8.0'
+version = '2.8.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/rails-assets'
-version = '0.10.62'
+version = '0.10.63'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/thin'
-version = '0.5.95'
+version = '0.5.96'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -136,11 +136,11 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/mri'
-version = '2.0.21'
+version = '2.0.22'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundler'
-version = '0.11.4'
+version = '0.11.5'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundle-install'
@@ -148,27 +148,27 @@ version = '0.9.39'
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '9.1.0'
+version = '9.1.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn'
-version = '2.6.3'
+version = '2.6.4'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn-install'
-version = '2.8.0'
+version = '2.8.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/rails-assets'
-version = '0.10.62'
+version = '0.10.63'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/unicorn'
-version = '0.4.98'
+version = '0.4.99'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -193,11 +193,11 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/mri'
-version = '2.0.21'
+version = '2.0.22'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundler'
-version = '0.11.4'
+version = '0.11.5'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundle-install'
@@ -205,27 +205,27 @@ version = '0.9.39'
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '9.1.0'
+version = '9.1.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn'
-version = '2.6.3'
+version = '2.6.4'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn-install'
-version = '2.8.0'
+version = '2.8.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/rails-assets'
-version = '0.10.62'
+version = '0.10.63'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/passenger'
-version = '0.16.14'
+version = '0.16.15'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -250,11 +250,11 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/mri'
-version = '2.0.21'
+version = '2.0.22'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundler'
-version = '0.11.4'
+version = '0.11.5'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundle-install'
@@ -262,27 +262,27 @@ version = '0.9.39'
 
 [[order.group]]
 id = 'paketo-buildpacks/node-engine'
-version = '9.1.0'
+version = '9.1.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn'
-version = '2.6.3'
+version = '2.6.4'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/yarn-install'
-version = '2.8.0'
+version = '2.8.1'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/rails-assets'
-version = '0.10.62'
+version = '0.10.63'
 optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/rackup'
-version = '0.4.89'
+version = '0.4.90'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
@@ -307,11 +307,11 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/mri'
-version = '2.0.21'
+version = '2.0.22'
 
 [[order.group]]
 id = 'paketo-buildpacks/bundler'
-version = '0.11.4'
+version = '0.11.5'
 optional = true
 
 [[order.group]]
@@ -321,7 +321,7 @@ optional = true
 
 [[order.group]]
 id = 'paketo-buildpacks/rake'
-version = '0.4.99'
+version = '0.4.100'
 
 [[order.group]]
 id = 'paketo-buildpacks/procfile'
