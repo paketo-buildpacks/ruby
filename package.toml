@@ -5,46 +5,46 @@ uri = 'build/buildpack.tgz'
 uri = 'docker://docker.io/paketobuildpacks/bundle-install:0.9.39'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/bundler:0.11.4'
+uri = 'docker://docker.io/paketobuildpacks/bundler:0.11.5'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/image-labels:4.14.9'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/mri:2.0.21'
+uri = 'docker://docker.io/paketobuildpacks/mri:2.0.22'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/node-engine:9.1.0'
+uri = 'docker://docker.io/paketobuildpacks/node-engine:9.1.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/passenger:0.16.14'
+uri = 'docker://docker.io/paketobuildpacks/passenger:0.16.15'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/procfile:5.15.10'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/puma:0.5.39'
+uri = 'docker://docker.io/paketobuildpacks/puma:0.5.40'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/rackup:0.4.89'
+uri = 'docker://docker.io/paketobuildpacks/rackup:0.4.90'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/rails-assets:0.10.62'
+uri = 'docker://docker.io/paketobuildpacks/rails-assets:0.10.63'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/rake:0.4.99'
+uri = 'docker://docker.io/paketobuildpacks/rake:0.4.100'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/thin:0.5.95'
+uri = 'docker://docker.io/paketobuildpacks/thin:0.5.96'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/unicorn:0.4.98'
+uri = 'docker://docker.io/paketobuildpacks/unicorn:0.4.99'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn-install:2.8.0'
+uri = 'docker://docker.io/paketobuildpacks/yarn-install:2.8.1'
 
 [[dependencies]]
-uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.3'
+uri = 'docker://docker.io/paketobuildpacks/yarn:2.6.4'
 
 [[dependencies]]
 uri = 'docker://docker.io/paketobuildpacks/environment-variables:4.12.5'
